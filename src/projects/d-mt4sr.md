@@ -2,7 +2,7 @@
 title: "D-MT4SR"
 subtitle: "Dynamic relation weighting for sequential recommendation"
 summary: "Replaces MT4SR's single global relation weight with a context-conditioned gate. Beats the published baseline in 10/10 seeds on Amazon Appliances."
-status: "Research · paper in preparation"
+status: "Research · paper in review at SASC journal"
 year: "2026"
 shape: "graph"
 tags: ["PyTorch", "Recommender Systems", "Transformers"]
@@ -19,4 +19,4 @@ MT4SR learns **one global weight per relationship type** for the whole dataset. 
 - **Dynamic loss weights**: the grid-searched auxiliary loss weights become learned corrections, optimised jointly by backprop.
 - **Popularity-aware negatives**: freq^0.75 negative sampling, which gives harder and more informative negatives.
 
-**Results.** Across multi-seed paired runs on Amazon Reviews, D-MT4SR beats the published baseline on NDCG@10 in **10/10 seeds on Appliances (+6.6%)** and **6/6 on Industrial & Scientific (+5.3%)**. The size of the gain tracks how dense the relation graph is. A manuscript is in preparation for IEEE Access.
+**Results.** Across multi-seed paired runs on Amazon Reviews, D-MT4SR beats the published baseline on NDCG@10 in **10/10 seeds on Appliances (+6.6%)** and **6/6 on Industrial & Scientific (+5.3%)**. The size of the gain tracks how dense the relation graph is. A manuscript is in review for the *Systems and Soft Computing* journal.
