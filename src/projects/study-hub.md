@@ -9,7 +9,7 @@ tags: ["Web", "Learning Design", "Vercel"]
 links:
   - { label: "Open Study Hub", url: "https://study-guides-hub.vercel.app/" }
 featured: true
-order: 1
+order: 2
 ---
 Study Hub is where I turn a semester of lecture decks, textbook chapters and transcripts into something I can actually learn from. It's a set of **offline-capable, self-contained study guides**, each built from scratch around one course, collected behind a single sign-in that keeps reading progress in sync across devices.
 
@@ -18,9 +18,9 @@ Each guide is written lesson by lesson instead of being summarised slide by slid
 **Guides currently on the hub**
 
 - **Big Data**: machine learning with big data, and graph analytics, as two tracks in one guide.
-- **Interview Prep**: placement preparation for technical interviews, from scratch.
-- **Social Network Analysis** (CSE 4464): networks, centrality and communities, lecture by lecture.
-- **Ethical Hacking & Cyber Security** (CSE 4449): lessons, labs, flashcards and an exam drill.
+- **Social Network Analysis**: networks, centrality and communities, lecture by lecture.
+- **Ethical Hacking & Cyber Security**: lessons, labs, flashcards and an exam drill.
 - **Reinforcement Learning**: bandits, MDPs, dynamic programming and Monte Carlo methods, built from Sutton & Barto.
+- **Computational Intelligence & Environmental Sustainability**: Neural networks, evolutionary and swarm optimisation, GIS and time-series forecasting for environmental sustainability.
 
 The guide sources live in private repositories, and the hub is the public front door.

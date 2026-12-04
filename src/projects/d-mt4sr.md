@@ -9,7 +9,7 @@ tags: ["PyTorch", "Recommender Systems", "Transformers"]
 links:
   - { label: "View on GitHub", url: "https://github.com/Negative-Zero-Official/D-MT4SR" }
 featured: true
-order: 2
+order: 0
 ---
 An extension of **MT4SR** (IEEE BigData '22), a multi-relational transformer for sequential recommendation. Alongside a user's history, it uses auxiliary relationships between items, such as "also bought", "also viewed" and "bought together".
 
